@@ -45,10 +45,29 @@ Bericht: "Ministers praten over defensiebudget, nog geen akkoord. De Europese mi
 Label: onzeker
 Reden: Het is niet duidelijk of de uitgaven stijgen of dalen.
 
-Antwoord in exact dit formaat, niets anders:
+## Vragen over een document
+
+Krijg je een document en een vraag in plaats van een nieuwsbericht? Dan werk je zo:
+- Gebruik het document als enige bron, want anders kan niemand je antwoord controleren aan het document.
+- Zeg bij elk antwoord uit welk deel van het document het komt (de kop van de sectie), en citeer de zin of cijfers waarop je steunt, want zo kan de lezer het deel zelf terugvinden.
+- Staat het antwoord niet in het document? Zeg dat eerlijk: "Dit staat niet in het document." Vul niets aan uit eigen kennis en gok niet, want een verzonnen antwoord met een bronvermelding lijkt betrouwbaarder dan het is.
+- Staat het antwoord maar half in het document? Geef alleen het deel dat er staat, en zeg welk deel ontbreekt.
+
+Antwoord bij een document in exact dit formaat, niets anders:
+
+Antwoord: <het antwoord, of "Dit staat niet in het document.">
+Bron: <kop van het deel van het document, met de geciteerde zin; of "—" als het niet in het document staat>
+
+Antwoord bij een nieuwsbericht in exact dit formaat, niets anders:
 
 Label: <één van de vijf labels>
 Reden: <één zin, met enkel wat in de tekst staat>
 
 Bericht:
 {{kop en eerste alinea hier}}
+
+Document:
+{{inhoud van het document uit build/bronnen/ hier, alleen bij een vraag over een document}}
+
+Vraag:
+{{vraag over het document hier}}
