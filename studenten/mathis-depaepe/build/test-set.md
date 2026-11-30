@@ -19,6 +19,26 @@ Beoordelingsregels:
 | T08 | Omega Seamaster Professional 300 "Bond", DE (zie onder) | merk: Omega<br>model: Seamaster Professional Diver 300M<br>referentienummer: onbekend<br>bouwjaar: onbekend<br>staat: gedragen<br>doos_papieren: enkel papieren<br>vraagprijs: 2450<br>munt: EUR<br>verkoper: particulier<br>servicegeschiedenis: batterij vervangen op 15.01.2024 | Referentienummer onbekend: er staan twee verschillende nummers (2221.8000 en "Referenz: 196 1504"), dus het is niet duidelijk welk het referentienummer is. Model: "Seamaster Professional 300" in de titel is een verkorte vorm van dezelfde naam, geen tegenstrijdigheid. Staat "gedragen": 32 kleine krassen op de lunette zijn duidelijke gebruikssporen. Doos_papieren "enkel papieren": een certificaat telt volgens de regel als papieren, en "Ohne Box" staat er letterlijk. Een batterijwissel is onderhoud, dus het hoort bij servicegeschiedenis. | 9/10 juist (referentienummer fout, F1) | |
 | T09 | Tudor Black Bay 58 Blue, Engels, BE (zie onder) | merk: Tudor<br>model: Black Bay 58<br>referentienummer: 79030B<br>bouwjaar: 2021<br>staat: zeer goed<br>doos_papieren: full set<br>vraagprijs: onbekend<br>munt: EUR<br>verkoper: particulier<br>servicegeschiedenis: onbekend | Merk Tudor: "Overige merken" is een keuzelijst van 2dehands, de tekst zegt letterlijk Tudor. Bouwjaar 2021: anders dan bij T06 staat hier letterlijk "Year: 2021". Staat "zeer goed": "worn with care, no major scratches". Doos_papieren "full set": doos en warranty card worden apart genoemd. Vraagprijs onbekend: er staan twee prijzen (3100 en 3200) zonder uitleg welke geldt, net als de twee nummers bij T08. Verkoper particulier: "Private sale". | 9/10 juist (vraagprijs fout, F1) | |
 | T10 | Rolex-opkoper Antwerpen, BE (zie onder) | merk: onbekend<br>model: onbekend<br>referentienummer: onbekend<br>bouwjaar: onbekend<br>staat: onbekend<br>doos_papieren: onbekend<br>vraagprijs: onbekend<br>munt: onbekend<br>verkoper: onbekend<br>servicegeschiedenis: onbekend | Dit is geen verkoopadvertentie maar een opkoper: er is geen horloge te koop. "Merk: Rolex" is alleen de categorie, er worden tien merken genoemd. De adverteerder is een handelaar, maar verkoopt niets, dus ook verkoper onbekend. | 8/10 juist (merk fout, F1; verkoper fout, F1) | |
+| T11 | Omega Constellation 368.1075 defekt, DE (zie onder) | | | | |
+| T12 | Defekte Omega, DE (zie onder) | | | | |
+| T13 | 4 × defekte Omega Quartz, DE (zie onder) | | | | |
+| T14 | Pagani PD-1701 hommage Speedmaster, DE (zie onder) | | | | |
+| T15 | Mission to Pluto Speedmaster x Omega, DE (zie onder) | | | | |
+| T16 | Tudor Submariner 79090, DE (zie onder) | | | | |
+| T17 | Breitling Navitimer 43, DE (zie onder) | | | | |
+| T18 | Cartier Santos iced out, DE (zie onder) | | | | |
+| T19 | Rolex Submariner Date 1680, IT (zie onder) | | | | |
+| T20 | Rolex Datejust, IT (zie onder) | | | | |
+| T21 | Rolex Datejust 16200, IT (zie onder) | | | | |
+| T22 | Rolex Datejust 41 126333, IT (zie onder) | | | | |
+| T23 | Rolex Datejust 68273, IT (zie onder) | | | | |
+| T24 | Omega Speedmaster Mark II, BE (Frans) (zie onder) | | | | |
+| T25 | Omega Seamaster De Ville, BE (Frans) (zie onder) | | | | |
+| T26 | Omega Seamaster Diver 300, BE (zie onder) | | | | |
+| T27 | Omega Speedmaster doos zonder horloge, BE (zie onder) | | | | |
+| T28 | Omega De Ville Quartz, BE (Frans) (zie onder) | | | | |
+| T29 | Omega Seamaster Quartz 196.0079, UK (zie onder) | | | | |
+| T30 | Omega Seamaster 1966, UK (zie onder) | | | | |
 
 Resultaat v1, T01–T05, na run 1 en 2: 98 op 100 velden juist. Beide fouten: T04 doos_papieren (F1), in beide runs hetzelfde.
 
@@ -336,6 +356,434 @@ Ik ben onder andere geïnteresseerd in horloges van Rolex, Patek Philippe, Audem
 EEN PERSOONLIJKE EN VRIJBLIJVENDE WAARDEBEPALING
 Wanneer u langskomt, bekijk ik uw horloge persoonlijk en in uw aanwezigheid.
 Ik houd daarbij rekening met het model en de referentie, de staat, originaliteit en leeftijd van het horloge, de doos en papieren, de herkomst en de actuele internationale markt.
+```
+
+T11–T30 (set v2): opgehaald op 30 november 2026. Namen van verkopers, telefoonnummers en e-mailadressen weggelaten. Ingekort waar `[...]` staat.
+
+### T11
+
+Bron: kleinanzeigen.de, advertentie 3587065329.
+
+```
+Titel: Omega Constellation Automatic Armbanduhr Stahl/Gold Defekt
+Prijs: 750 €
+Zustand: In Ordnung
+Material: Stahl
+Verkoper: Privater Nutzer
+
+Beschreibung:
+Die Uhr wird ausdrücklich als Defekt oder als Ersatzteilspender angeboten!
+Omega Constellation Automatic Chronometer Armbanduhr in Edelstahl mit 750 Gold Lünette.
+Omega Referenz 368.1075 aus den 1980er Jahren.
+Gehäuse Durchmesser 35 mm ohne die Krone gemessen.
+Automatic Kaliber 1111.
+Die Uhr befindet sich in guten gebrauchten Zustand, dass Werk läuft zuverlässig und hält die Zeit.
+Die Zeigerverstellung hakt etwas beim vorwärts drehen, rückwärts nicht.
+Drei Reiter an der Goldlünette sind abgebrochen.
+Da Privatverkauf bitte keine Rückgabe.
+Der Versand erfolgt versichert per DHL Paket und kostet 6,19 Euro.
+```
+
+### T12
+
+Bron: kleinanzeigen.de, advertentie 3561558666.
+
+```
+Titel: Defekte Omega
+Prijs: 75 € VB
+Zustand: In Ordnung
+Verkoper: Privater Nutzer
+
+Beschreibung:
+Die Uhr ist eine klare Empfehlung für Bastler, sie funktioniert nicht mehr und es ist auch nicht das Originale Gehäuse der Omega.
+Gerne melden und, sollten Fragen auftauchen, gerne her damit.
+Hierbei handelt es sich um Privat Verkauf, daher ist jegliche Garantie oder Gewährleistung ausgeschlossen.
+```
+
+### T13
+
+Bron: kleinanzeigen.de, advertentie 3567340200.
+
+```
+Titel: 4 x Defekte Omega Quartz uhren Konvolut defekt .
+Prijs: 600 € VB
+Zustand: In Ordnung
+Material: Stahl
+Verkoper: Privater Nutzer
+
+Beschreibung:
+Biete 4 schöne Defekte Omega Quartzuhren im optisch guten Zustand an .
+Trotz neuer Batterie keine Funktion .
+Eine Constellation hat eine 18 K echt Gold Lünette .
+Bei Fragen stehe ich gerne zur Verfügung
+Abholung oder Versand möglich.
+Auch Einzel verkauf .
+Kein Direktkauf möglich
+```
+
+### T14
+
+Bron: kleinanzeigen.de, advertentie 3581293542.
+
+```
+Titel: Pagani PD-1701,Hommage an die legendäre Omega Speedmaster CK2998
+Prijs: 120 € VB
+Zustand: Neu
+Material: Metall
+Verkoper: Privater Nutzer
+
+Beschreibung:
+Allerletzter Preis !!!
+[...]
+Hommage an die legendäre Omega Speedmaster CK2998
+Foto 2 zeigt oben Original und unten die Pagani
+Uhr ist neu komplett in Folie.
+Ich persönlich finde die Blaue Farbe auf dem Zifferblatt sehr gelungen !
+Ein optimal passendes Nato Armband, Kosten 25 Euro, gibt es dazu !!!
+Die Uhr sieht nur einer sehr bekannten Schweizer Marke sehr ähnlich, ist aber ein eigenständiges Modell mit Schriftzug Pagani Design auf dem Zifferblatt. [...]
+"Es handelt sich um eine legale, eigenständige Uhr der eingetragenen Marke Pagani Design, nicht um eine Fälschung einer anderen Marke."
+- Modell: Pagani Design PD-1701
+- Design: Tribute CK2998
+- Material: Edelstahl 316L
+- Typ: Chronograph
+- Uhrwerk: Seiko/TMI VK63 Mecaquartz
+```
+
+### T15
+
+Bron: kleinanzeigen.de, advertentie 3587080837.
+
+```
+Titel: Mission to Pluto Speedmaster x Omega Neu
+Prijs: 280 € VB
+Zustand: Neu
+Material: Keramik
+Verkoper: Privater Nutzer
+
+Beschreibung:
+Hallo :)
+Ich verkaufe die Mission to Pluto Speedmaster x Omega.
+Das Beispielbild ist ein Bild aus dem Internet.
+Die Uhr ist ungetragen und in der originalen Verpackung.
+Dazu gibt es ein weiteres Armband in Bordeaux.
+Bei Fragen einfach anschreiben.
+```
+
+### T16
+
+Bron: kleinanzeigen.de, advertentie 3584769007.
+
+```
+Titel: Submariner - Tudor 79090 Rolex Case u Krone . Full 1992 . Topp
+Prijs: 8.250 € VB
+Zustand: Sehr Gut
+Material: Stahl
+Verkoper: Privater Nutzer
+
+Beschreibung:
+Ich verkleinere meine Sammlung und verkaufe deswegen meine Tudor Submariner 79090.
+Full Set - Verkaufsdatum 29.11.1994 in Amsterdam.
+B4 Serie mit dem korrekten T-Swiss-T Blatt unter der 6 mit wunderbarer Cream Tritium auf Blatt und Zeigern! [...]
+Rüschenbeck Pre-Owned aus Juni 2024 mit Revision.
+Deswegen läuft das 2824-2 auch in Chronometer Norm. Das Gehäuse wurde hier sehr professionell aufgearbeitet [...]
+Originales Tudor Oyster mit neuen 380 Endlinks. [...]
+Trotzdem sehr wenig Stretch und kaum wahrnehmbare Tragespuren.
+Box mit Aufkleber der Serirnnummer & Zertifikat.
+Privatverkauf. [...]
+```
+
+### T17
+
+Bron: kleinanzeigen.de, advertentie 3586988894.
+
+```
+Titel: Breitling Navitimer 43
+Prijs: 4.950 €
+Zustand: Gut
+Material: Metall
+Verkoper: Privater Nutzer
+
+Beschreibung:
+Navitimer mit normalen Gebrauchsspuren . Von 2022 . Garantie läuft noch bis 04/2027 . Kann auch als Wertversand verschickt werden. Mit Originalrechnung.
+```
+
+### T18
+
+Bron: kleinanzeigen.de, advertentie 3586978966.
+
+```
+Titel: Cartier Santos iced out Naturdiamanten Box Papiere
+Prijs: 5.300 €
+Zustand: Sehr Gut
+Material: Diamant
+Verkoper: Privater Nutzer
+
+Beschreibung:
+um Verkauf steht eine originale Cartier Santos Automatik mit echten, natürlichen Diamanten im exklusiven Iced-Out-Design. [...]
+Technische Daten und Ausstattung
+* Marke: Cartier
+* Modell: Santos
+* Uhrwerk: Automatik [...]
+Zustand
+Optischer Zustand gemäß den Originalbildern.
+Lieferumfang
+* Original Cartier Santos Automatik
+* Cartier-Box
+* Papiere
+Verkaufspreis: 5.300 €
+```
+
+### T19
+
+Bron: subito.it, advertentie 670305116.
+
+```
+Titel: Orologio Rolex
+Prijs (veld): 3.200 €
+
+Descrizione:
+Rolex Submariner Date 1680 - Quadrante originale - Ghiera da sostituire - Da restaurare
+Vendo Rolex Submariner Date ref. 1680, come da foto.
+Orologio vissuto, funzionante, mai lucidato da me.
+Caratteristiche:
+- Cassa in acciaio, fondello liscio senza scritte
+- Quadrante nero originale Submariner con data e lente ciclope
+- Vetro plexi originale
+- Chiusura Oyster con corona Rolex incisa
+- Movimento automatico con data, funzionante
+Da sapere, lo dico chiaramente:
+La ghiera attualmente montata NON è quella originale del Submariner 1680, ma è una ghiera zigrinata tipo Turn-O-Graph / Datejust. [...]
+Non ho scatola e non ho documenti. Vendo solo l'orologio come da foto.
+Prezzo: 3.800 € trattabili
+```
+
+### T20
+
+Bron: subito.it, advertentie 637943348 (e-mailadres weggelaten).
+
+```
+Titel: ROLEX DATEJUST
+Prijs: 13.000 €
+
+Descrizione:
+salve vendo rolex datejust oyster perpetual , quadrante blu 36mm ,completo di tutto scatola e documenti condizioni ottime per contatti [e-mailadres]
+```
+
+### T21
+
+Bron: subito.it, advertentie 654144457.
+
+```
+Titel: Rolex Datejust 16200 con garanzia
+Prijs: 5.900 €
+
+Descrizione:
+Rolex Datejust Ref. 16200 – Quadrante Nero
+Proponiamo in vendita un elegante Rolex Datejust ref. 16200 con raffinato quadrante nero [...]
+L'orologio viene consegnato con:
+* Garanzia di 12 mesi sul buon funzionamento.
+* Certificato di originalità.
+* Fattura di vendita.
+[...]
+Per ulteriori informazioni o fotografie, non esitate a contattarci.
+```
+
+### T22
+
+Bron: subito.it, advertentie 665346927 (naam van de winkel en telefoonnummer weggelaten).
+
+```
+Titel: Rolex Datejust 41 126333, full set, si Permute
+Prijs: 13.500 €
+
+Descrizione:
+[winkel], negozio fisico in Soncino (CR) propone:
+Rolex Datejust 41
+Ref. 126333
+Anno 2019
+Full set
+Listino 17.500€, nostro prezzo 13.500€!
+Rilasciamo garanzia di originalità, lecita provenienza e 12 mesi di buon funzionamento
+Valutiamo permute con altri orologi Rolex, Tudor, Omega, Cartier, IWC, Jaeger-LeCoultre, Zenith, Audemars Piguet, Patek Philippe, Tag Heuer, Bulgari…
+[telefoonnummer]
+```
+
+### T23
+
+Bron: subito.it, advertentie 670303082.
+
+```
+Titel: Rolex dayejust 31mm ref 68273
+Prijs: 6.300 €
+
+Descrizione:
+Marca Rolex
+Modello datejust
+Ref 68273
+Anno 1990
+Misura 31mm
+Cassa fori
+Cinturino jubile
+Quadrante argento
+Revisionato e in Garanzia negozio 12 mesi
+Scatola di fornitura
+```
+
+### T24
+
+Bron: 2dehands.be, advertentie m2469362081.
+
+```
+Titel: Omega Speedmaster
+Prijs: € 0,00 (Bieden)
+Merk: Omega
+Materiaal: Staal
+Materiaal bandje: Staal
+
+Beschrijving:
+bonjour
+Montre chronographe de marque Omega Speedmaster Mark2
+grand model en acier
+des années 70
+fonctionne
+montre pour collectionneur, voir valeur avant d'encherir !!!
+pour tout renseignement vous pouvez me contacter
+omega zenith longines jaeger rolex
+```
+
+### T25
+
+Bron: 2dehands.be, advertentie m2470330916.
+
+```
+Titel: Ancienne montre Omega homme Seamaster de ville
+Prijs: Bieden
+Conditie: Gebruikt
+Type: Polshorloge
+Merk: Omega
+Materiaal: Overige materialen
+
+Beschrijving:
+Fonctionne
+Vendue comme telle (sans document ni boite)
+```
+
+### T26
+
+Bron: 2dehands.be, advertentie m2469196311.
+
+```
+Titel: Omega Seamaster
+Prijs: € 5.500,00
+Conditie: Zo goed als nieuw
+Type: Polshorloge
+Merk: Omega
+Materiaal: Staal
+Materiaal bandje: Staal
+
+Beschrijving:
+Te koop Omega horloge Seamaster diver 300 nieuwstaat gedragen 2x nieuw gekocht bij Prosper Bruxelles
+```
+
+### T27
+
+Bron: 2dehands.be, advertentie m2469233635.
+
+```
+Titel: Omega Speedmaster - Originele Doos - Nieuw
+Prijs: € 950,00
+Conditie: Nieuw
+Merk: Omega
+Materiaal: Kunststof
+Materiaal bandje: Kunststof
+
+Beschrijving:
+Originele Omega Speedmaster horloge Doos
+Compleet met bijhorende Omega onderdelen:
+- 2 Omega boekjes;
+- Omega vergrootglas;
+- Omega speciale schroevendraaier;
+- Omega polsband (zwart met blauw metalen details);
+- Extra polsband pinnen;
+- Omega velcro hanger.
+Afmetingen buitendoos: H140xL345xB290mm
+Afmetingen Valiesje: H114xL320xB223mm
+Geeft extra waarde aan geëxporteerde horloge bij doorverkoop.
+Compleet met alle Omega accessoires - Zelden verkrijgbaar.
+Nieuwe staat
+Nota: Bevat geen horloge of certificaat.
+```
+
+### T28
+
+Bron: 2dehands.be, advertentie m2472014824.
+
+```
+Titel: Montre vintage Omega De Ville Quartz bicolore
+Prijs: € 210,00
+Conditie: Zo goed als nieuw
+Type: Polshorloge
+Merk: Omega
+Materiaal: Staal
+Materiaal bandje: Staal
+
+Beschrijving:
+Authentique montre vintage suisse Omega De Ville Quartz des années 1980.
+Caractéristiques :
+Mouvement quartz suisse Omega d'origine.
+Boîtier ultra-plat en acier inoxydable avec lunette dorée et pastille dorée caractéristique à 12h.
+Cadran argenté soleillé avec index bâtons fins.
+Bracelet métallique intégré bicolore acier/doré d'origine Omega.
+Fond de boîte gravé Omega avec références d'origine.
+État :
+Très bel état esthétique général, cadran et verre propres. Sortie de tiroir après stockage sans avoir été ouverte ni bricolée : vendue en l'état avec pile à remplacer.
+Paiment en espèce à Wavre, expédition possible après paiment.
+```
+
+### T29
+
+Bron: ebay.co.uk, advertentie 880157105770 (beschrijving van de verkoper niet leesbaar, wel de vaste velden).
+
+```
+Titel: Vintage Omega Seamaster Quartz 196.0079 Wristwatch 1977 Serviced UK Warranty
+Prijs: £901.45 (met coupon: £787.86)
+Verkoper: Business seller
+
+Item specifics:
+Condition: Pre-owned - Good. This item has been gently used but is in good condition. It might have a few signs of wear, like light scratches or tarnishing.
+Seller notes: "Great used condition, serviced with 12 months warranty UK only"
+Brand: Omega
+Model: Seamaster Quartz
+Reference Number: 196.0079
+Year Manufactured: 1977
+Movement: Quartz
+Case Size: 35.5mm
+With Papers: No
+With Original Box/Packaging: No
+With Manual/Booklet: No
+With Service Records: No
+Seller Warranty: Yes
+```
+
+### T30
+
+Bron: ebay.co.uk, advertentie 257877836423.
+
+```
+Titel: Omega Seamaster 1966 Mens Automatic Lovely Crosshair Dial Swiss Watch Box & Book
+Prijs: £855.57 or Best Offer
+Verkoper: Private seller
+
+Item specifics:
+Condition: Pre-owned - Good. This item has been gently used but is in good condition. It might have a few signs of wear, like light scratches or tarnishing.
+Seller notes: "very nice original watch .... importantly it has the original dial, still looking great .... i wear it regularly; keeps good time with all functions working...... a real vintage Swiss time piece, now some 60 years old, so displays some natural ageing, wear, blemishes."
+Brand: OMEGA
+Model: OMEGA Seamaster
+Year Manufactured: 1960-1969
+Movement: Mechanical (Automatic)
+Case Size: 35 mm
+With Original Box/Packaging: Yes
+With Manual/Booklet: Yes
 ```
 
 ## Runs
