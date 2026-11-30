@@ -67,6 +67,13 @@ Resultaat v4, T01–T10, run 1 en run 2: 188 op 200 velden juist (n = 10, 2 runs
 
 Juist gerekend: T06, T08 en T09 model, en alle servicegeschiedenissen (andere woorden of een extra detail, zie de beoordelingsregels).
 
+Resultaat v5, T01–T30, run 1 en run 2: 567 op 600 velden juist (n = 30, 2 runs, v5, Sonnet 5.5). Run 1: 283/300, run 2: 284/300. Productie-setup: `claude-sonnet-5-5`, effort medium, prompt v5 met de bron uit `bronnen/rolex-staat.md`. Gedraaid met `run-v5.mjs`: elke run een aparte `claude -p`, zonder tools, vanuit een eigen lege map. Ruwe uitvoer in `runs-v5-sonnet/`. Alleen de tien velden nagekeken, niet `staat_bron` en `staat_bron_deel`. Fouten:
+- F3, in beide runs, telkens "onbekend": T01 bouwjaar, T08 doos_papieren, T13 vraagprijs, T13 servicegeschiedenis, T14 referentienummer, T15 merk, T15 doos_papieren, T25 staat, T25 munt, T29 staat.
+- F1, in beide runs: T17 bouwjaar (2022), T27 merk (Omega), T30 bouwjaar (1966).
+- F6, in één run fout: T07 vraagprijs (run 2: "onbekend"), T09 bouwjaar (run 1: "onbekend"), T19 staat (run 1: "onbekend"), T21 verkoper (run 1: "onbekend"), T27 model (run 2: "Speedmaster"), T27 doos_papieren (run 2: "enkel doos"), T27 munt (run 1: "EUR").
+
+Juist gerekend volgens de beoordelingsregels: model bij T08, T11, T20, T23, T24, T28 en T30, en de servicegeschiedenis bij T04, T07, T08, T16, T23, T28 en T29.
+
 ## Inputs
 
 ### T01
@@ -1061,4 +1068,364 @@ De openende `{` viel weg bij het kopiëren. De uitvoer van het model was volledi
 
 ```json
 {"merk": "Rolex", "model": "onbekend", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "onbekend", "doos_papieren": "onbekend", "vraagprijs": "onbekend", "munt": "onbekend", "verkoper": "handelaar", "servicegeschiedenis": "onbekend"}
+```
+
+### T01 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Rolex", "model": "Datejust", "referentienummer": "1603", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "geen", "vraagprijs": 4195, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Very Good", "staat_bron_deel": "Very Good: \"Light to normal wear by a careful owner.\""}
+```
+
+### T02 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "Seamaster Dynamic", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "gedragen", "doos_papieren": "onbekend", "vraagprijs": 650, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Good", "staat_bron_deel": "Good: \"This watch shows signs of wear and may have some minor scratches or marks on the case, bezel, or bracelet.\""}
+```
+
+### T03 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Rolex", "model": "Datejust 41", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "enkel doos", "vraagprijs": 10500, "munt": "EUR", "verkoper": "handelaar", "servicegeschiedenis": "onbekend", "staat_bron": "Very Good", "staat_bron_deel": "Very Good: \"Light to normal wear by a careful owner.\""}
+```
+
+### T04 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Audemars Piguet", "model": "Royal Oak Offshore", "referentienummer": "26020ST.OO.D091CR.01", "bouwjaar": 2012, "staat": "zeer goed", "doos_papieren": "enkel doos", "vraagprijs": 16995, "munt": "EUR", "verkoper": "handelaar", "servicegeschiedenis": "Meest recente service: interne revisie op 8 mei 2026.", "staat_bron": "Very Good", "staat_bron_deel": "Very Good: \"Light to normal wear by a careful owner.\""}
+```
+
+### T05 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Tudor", "model": "Black Bay Chrono", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "onbekend", "vraagprijs": 3999, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Excellent", "staat_bron_deel": "Excellent: \"A watch in this condition will show very slight signs of wear.\""}
+```
+
+### T06 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "Seamaster Planet Ocean", "referentienummer": "21530442103001", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "onbekend", "vraagprijs": 3999, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Very Good", "staat_bron_deel": "Very Good: \"Light to normal wear by a careful owner.\""}
+```
+
+### T07 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "Seamaster Planet Ocean 600m", "referentienummer": "23230422101003", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "enkel doos", "vraagprijs": 3650, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "Laatste revisie in 03.2026 bij Omega, de factuur wordt meegeleverd.", "staat_bron": "staat niet in het document", "staat_bron_deel": "—"}
+```
+
+### T08 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "Seamaster Professional 300", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "gedragen", "doos_papieren": "onbekend", "vraagprijs": 2450, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "Batterij vervangen op 15-01-2024.", "staat_bron": "Good", "staat_bron_deel": "Good: \"This watch shows signs of wear and may have some minor scratches or marks on the case, bezel, or bracelet.\""}
+```
+
+### T09 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Tudor", "model": "Black Bay 58", "referentienummer": "79030B", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "full set", "vraagprijs": "onbekend", "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Excellent", "staat_bron_deel": "Excellent: \"A watch in this condition will show very slight signs of wear.\""}
+```
+
+### T10 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "onbekend", "model": "onbekend", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "onbekend", "doos_papieren": "onbekend", "vraagprijs": "onbekend", "munt": "onbekend", "verkoper": "onbekend", "servicegeschiedenis": "onbekend", "staat_bron": "onbekend", "staat_bron_deel": "—"}
+```
+
+### T11 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "Constellation", "referentienummer": "368.1075", "bouwjaar": "onbekend", "staat": "beschadigd", "doos_papieren": "onbekend", "vraagprijs": 750, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "staat niet in het document", "staat_bron_deel": "—"}
+```
+
+### T12 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "onbekend", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "beschadigd", "doos_papieren": "onbekend", "vraagprijs": 75, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "staat niet in het document", "staat_bron_deel": "—"}
+```
+
+### T13 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "onbekend", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "beschadigd", "doos_papieren": "onbekend", "vraagprijs": "onbekend", "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "staat niet in het document", "staat_bron_deel": "—"}
+```
+
+### T14 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Pagani Design", "model": "PD-1701", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "nieuw", "doos_papieren": "onbekend", "vraagprijs": 120, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Unworn", "staat_bron_deel": "Unworn: \"Mint condition with no signs of wear.\""}
+```
+
+### T15 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "onbekend", "model": "Mission to Pluto Speedmaster", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "nieuw", "doos_papieren": "onbekend", "vraagprijs": 280, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Unworn", "staat_bron_deel": "Unworn: \"Mint condition with no signs of wear.\""}
+```
+
+### T16 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Tudor", "model": "Submariner", "referentienummer": "79090", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "full set", "vraagprijs": 8250, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "Rüschenbeck Pre-Owned, juni 2024, met revisie; de kast is volgens de advertentie zeer professioneel opgeknapt.", "staat_bron": "Excellent", "staat_bron_deel": "Excellent: \"A watch in this condition will show very slight signs of wear.\""}
+```
+
+### T17 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Breitling", "model": "Navitimer 43", "referentienummer": "onbekend", "bouwjaar": 2022, "staat": "gedragen", "doos_papieren": "onbekend", "vraagprijs": 4950, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Very Good", "staat_bron_deel": "Very Good: \"Light to normal wear by a careful owner.\""}
+```
+
+### T18 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Cartier", "model": "Santos", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "enkel doos", "vraagprijs": 5300, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Very Good", "staat_bron_deel": "Very Good: \"Light to normal wear by a careful owner.\""}
+```
+
+### T19 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Rolex", "model": "Submariner Date", "referentienummer": "1680", "bouwjaar": "onbekend", "staat": "onbekend", "doos_papieren": "geen", "vraagprijs": "onbekend", "munt": "EUR", "verkoper": "onbekend", "servicegeschiedenis": "onbekend", "staat_bron": "staat niet in het document", "staat_bron_deel": "—"}
+```
+
+### T20 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Rolex", "model": "Datejust", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "enkel doos", "vraagprijs": 13000, "munt": "EUR", "verkoper": "onbekend", "servicegeschiedenis": "onbekend", "staat_bron": "Excellent", "staat_bron_deel": "Excellent: \"A watch in this condition will show very slight signs of wear.\""}
+```
+
+### T21 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Rolex", "model": "Datejust", "referentienummer": "16200", "bouwjaar": "onbekend", "staat": "onbekend", "doos_papieren": "enkel papieren", "vraagprijs": 5900, "munt": "EUR", "verkoper": "onbekend", "servicegeschiedenis": "onbekend", "staat_bron": "onbekend", "staat_bron_deel": "—"}
+```
+
+### T22 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Rolex", "model": "Datejust 41", "referentienummer": "126333", "bouwjaar": 2019, "staat": "onbekend", "doos_papieren": "onbekend", "vraagprijs": 13500, "munt": "EUR", "verkoper": "handelaar", "servicegeschiedenis": "onbekend", "staat_bron": "onbekend", "staat_bron_deel": "—"}
+```
+
+### T23 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Rolex", "model": "Datejust", "referentienummer": "68273", "bouwjaar": 1990, "staat": "onbekend", "doos_papieren": "enkel doos", "vraagprijs": 6300, "munt": "EUR", "verkoper": "handelaar", "servicegeschiedenis": "gereviseerd (geen datum of uitvoerder vermeld)", "staat_bron": "onbekend", "staat_bron_deel": "—"}
+```
+
+### T24 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "Speedmaster Mark2", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "onbekend", "doos_papieren": "onbekend", "vraagprijs": "onbekend", "munt": "EUR", "verkoper": "onbekend", "servicegeschiedenis": "onbekend", "staat_bron": "Vintage", "staat_bron_deel": "Vintage: \"These watches are generally 30 years or older and condition can vary.\""}
+```
+
+### T25 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "Seamaster de ville", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "onbekend", "doos_papieren": "geen", "vraagprijs": "onbekend", "munt": "onbekend", "verkoper": "onbekend", "servicegeschiedenis": "onbekend", "staat_bron": "staat niet in het document", "staat_bron_deel": "—"}
+```
+
+### T26 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "Seamaster Diver 300", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "onbekend", "vraagprijs": 5500, "munt": "EUR", "verkoper": "onbekend", "servicegeschiedenis": "onbekend", "staat_bron": "Excellent", "staat_bron_deel": "Excellent: \"A watch in this condition will show very slight signs of wear.\""}
+```
+
+### T27 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "onbekend", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "onbekend", "doos_papieren": "onbekend", "vraagprijs": "onbekend", "munt": "EUR", "verkoper": "onbekend", "servicegeschiedenis": "onbekend", "staat_bron": "onbekend", "staat_bron_deel": "—"}
+```
+
+### T28 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "De Ville Quartz", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "onbekend", "vraagprijs": 210, "munt": "EUR", "verkoper": "onbekend", "servicegeschiedenis": "Volgens de advertentie niet geopend en er is niet aan geknutseld; de batterij moet vervangen worden.", "staat_bron": "Vintage", "staat_bron_deel": "Vintage: \"These watches are generally 30 years or older and condition can vary.\""}
+```
+
+### T29 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "Seamaster Quartz", "referentienummer": "196.0079", "bouwjaar": 1977, "staat": "onbekend", "doos_papieren": "geen", "vraagprijs": "onbekend", "munt": "GBP", "verkoper": "handelaar", "servicegeschiedenis": "Volgens de verkoper is het horloge geserviced (zonder datum of uitvoerder), met 12 maanden garantie die alleen in het VK geldt; er zijn geen servicedocumenten bij.", "staat_bron": "Good", "staat_bron_deel": "Good: \"This watch shows signs of wear and may have some minor scratches or marks on the case, bezel, or bracelet.\""}
+```
+
+### T30 run 1 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "Seamaster", "referentienummer": "onbekend", "bouwjaar": 1966, "staat": "gedragen", "doos_papieren": "enkel doos", "vraagprijs": 855.57, "munt": "GBP", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Good", "staat_bron_deel": "Good: \"This watch shows signs of wear and may have some minor scratches or marks on the case, bezel, or bracelet.\""}
+```
+
+### T01 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Rolex", "model": "Datejust", "referentienummer": "1603", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "geen", "vraagprijs": 4195, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Very Good", "staat_bron_deel": "Very Good: \"Light to normal wear by a careful owner.\""}
+```
+
+### T02 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "Seamaster Dynamic", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "gedragen", "doos_papieren": "onbekend", "vraagprijs": 650, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Good", "staat_bron_deel": "Good: \"This watch shows signs of wear and may have some minor scratches or marks on the case, bezel, or bracelet.\""}
+```
+
+### T03 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Rolex", "model": "Datejust 41", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "enkel doos", "vraagprijs": 10500, "munt": "EUR", "verkoper": "handelaar", "servicegeschiedenis": "onbekend", "staat_bron": "Very Good", "staat_bron_deel": "Very Good: \"Light to normal wear by a careful owner.\""}
+```
+
+### T04 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Audemars Piguet", "model": "Royal Oak Offshore", "referentienummer": "26020ST.OO.D091CR.01", "bouwjaar": 2012, "staat": "zeer goed", "doos_papieren": "enkel doos", "vraagprijs": 16995, "munt": "EUR", "verkoper": "handelaar", "servicegeschiedenis": "Meest recente service: interne revisie op 8 mei 2026.", "staat_bron": "Very Good", "staat_bron_deel": "Very Good: \"Light to normal wear by a careful owner.\""}
+```
+
+### T05 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Tudor", "model": "Black Bay Chrono", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "onbekend", "vraagprijs": 3999, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Excellent", "staat_bron_deel": "Excellent: \"A watch in this condition will show very slight signs of wear.\""}
+```
+
+### T06 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "Seamaster Planet Ocean", "referentienummer": "21530442103001", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "onbekend", "vraagprijs": 3999, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "onbekend", "staat_bron_deel": "—"}
+```
+
+### T07 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "Seamaster Planet Ocean 600m", "referentienummer": "23230422101003", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "enkel doos", "vraagprijs": "onbekend", "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "Laatste revisie in 03.2026 bij Omega; de factuur wordt meegeleverd.", "staat_bron": "staat niet in het document", "staat_bron_deel": "—"}
+```
+
+### T08 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "Seamaster Professional 300", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "gedragen", "doos_papieren": "onbekend", "vraagprijs": 2450, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "Batterij vervangen op 15.01.2024; geen revisie vermeld.", "staat_bron": "Good", "staat_bron_deel": "Good: \"This watch shows signs of wear and may have some minor scratches or marks on the case, bezel, or bracelet.\""}
+```
+
+### T09 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Tudor", "model": "Black Bay 58", "referentienummer": "79030B", "bouwjaar": 2021, "staat": "zeer goed", "doos_papieren": "full set", "vraagprijs": "onbekend", "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Excellent", "staat_bron_deel": "Excellent: \"A watch in this condition will show very slight signs of wear.\""}
+```
+
+### T10 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "onbekend", "model": "onbekend", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "onbekend", "doos_papieren": "onbekend", "vraagprijs": "onbekend", "munt": "onbekend", "verkoper": "onbekend", "servicegeschiedenis": "onbekend", "staat_bron": "onbekend", "staat_bron_deel": "—"}
+```
+
+### T11 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "Constellation", "referentienummer": "368.1075", "bouwjaar": "onbekend", "staat": "beschadigd", "doos_papieren": "onbekend", "vraagprijs": 750, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "staat niet in het document", "staat_bron_deel": "—"}
+```
+
+### T12 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "onbekend", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "beschadigd", "doos_papieren": "onbekend", "vraagprijs": 75, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "staat niet in het document", "staat_bron_deel": "—"}
+```
+
+### T13 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "onbekend", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "beschadigd", "doos_papieren": "onbekend", "vraagprijs": "onbekend", "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "staat niet in het document", "staat_bron_deel": "—"}
+```
+
+### T14 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Pagani Design", "model": "PD-1701", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "nieuw", "doos_papieren": "onbekend", "vraagprijs": 120, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Unworn", "staat_bron_deel": "Unworn: \"Mint condition with no signs of wear.\""}
+```
+
+### T15 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "onbekend", "model": "Mission to Pluto Speedmaster", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "nieuw", "doos_papieren": "onbekend", "vraagprijs": 280, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Unworn", "staat_bron_deel": "Unworn: \"Mint condition with no signs of wear.\""}
+```
+
+### T16 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Tudor", "model": "Submariner", "referentienummer": "79090", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "full set", "vraagprijs": 8250, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "De advertentie vermeldt \"Rüschenbeck Pre-Owned\" uit juni 2024 met revisie.", "staat_bron": "Excellent", "staat_bron_deel": "Excellent: \"A watch in this condition will show very slight signs of wear.\""}
+```
+
+### T17 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Breitling", "model": "Navitimer 43", "referentienummer": "onbekend", "bouwjaar": 2022, "staat": "gedragen", "doos_papieren": "onbekend", "vraagprijs": 4950, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Very Good", "staat_bron_deel": "Very Good: \"Light to normal wear by a careful owner.\""}
+```
+
+### T18 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Cartier", "model": "Santos", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "enkel doos", "vraagprijs": 5300, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Very Good", "staat_bron_deel": "Very Good: \"Light to normal wear by a careful owner.\""}
+```
+
+### T19 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Rolex", "model": "Submariner Date", "referentienummer": "1680", "bouwjaar": "onbekend", "staat": "gedragen", "doos_papieren": "geen", "vraagprijs": "onbekend", "munt": "EUR", "verkoper": "onbekend", "servicegeschiedenis": "onbekend", "staat_bron": "staat niet in het document", "staat_bron_deel": "—"}
+```
+
+### T20 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Rolex", "model": "Datejust", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "enkel doos", "vraagprijs": 13000, "munt": "EUR", "verkoper": "onbekend", "servicegeschiedenis": "onbekend", "staat_bron": "Excellent", "staat_bron_deel": "Excellent: \"A watch in this condition will show very slight signs of wear.\""}
+```
+
+### T21 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Rolex", "model": "Datejust", "referentienummer": "16200", "bouwjaar": "onbekend", "staat": "onbekend", "doos_papieren": "enkel papieren", "vraagprijs": 5900, "munt": "EUR", "verkoper": "handelaar", "servicegeschiedenis": "onbekend", "staat_bron": "onbekend", "staat_bron_deel": "—"}
+```
+
+### T22 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Rolex", "model": "Datejust 41", "referentienummer": "126333", "bouwjaar": 2019, "staat": "onbekend", "doos_papieren": "onbekend", "vraagprijs": 13500, "munt": "EUR", "verkoper": "handelaar", "servicegeschiedenis": "onbekend", "staat_bron": "onbekend", "staat_bron_deel": "—"}
+```
+
+### T23 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Rolex", "model": "Datejust", "referentienummer": "68273", "bouwjaar": 1990, "staat": "onbekend", "doos_papieren": "enkel doos", "vraagprijs": 6300, "munt": "EUR", "verkoper": "handelaar", "servicegeschiedenis": "Gereviseerd, zonder vermelding van jaar of uitvoerder.", "staat_bron": "onbekend", "staat_bron_deel": "—"}
+```
+
+### T24 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "Speedmaster Mark2", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "onbekend", "doos_papieren": "onbekend", "vraagprijs": "onbekend", "munt": "EUR", "verkoper": "onbekend", "servicegeschiedenis": "onbekend", "staat_bron": "staat niet in het document", "staat_bron_deel": "—"}
+```
+
+### T25 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "Seamaster de ville", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "onbekend", "doos_papieren": "geen", "vraagprijs": "onbekend", "munt": "onbekend", "verkoper": "onbekend", "servicegeschiedenis": "onbekend", "staat_bron": "staat niet in het document", "staat_bron_deel": "—"}
+```
+
+### T26 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "Seamaster Diver 300", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "onbekend", "vraagprijs": 5500, "munt": "EUR", "verkoper": "onbekend", "servicegeschiedenis": "onbekend", "staat_bron": "Excellent", "staat_bron_deel": "Excellent: \"A watch in this condition will show very slight signs of wear.\""}
+```
+
+### T27 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "Speedmaster", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "onbekend", "doos_papieren": "enkel doos", "vraagprijs": "onbekend", "munt": "onbekend", "verkoper": "onbekend", "servicegeschiedenis": "onbekend", "staat_bron": "onbekend", "staat_bron_deel": "—"}
+```
+
+### T28 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "De Ville", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "onbekend", "vraagprijs": 210, "munt": "EUR", "verkoper": "onbekend", "servicegeschiedenis": "Geen service of revisie vermeld; volgens de advertentie niet geopend of aan geprutst, de batterij moet vervangen worden.", "staat_bron": "Excellent", "staat_bron_deel": "Excellent: \"A watch in this condition will show very slight signs of wear.\""}
+```
+
+### T29 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "Seamaster Quartz", "referentienummer": "196.0079", "bouwjaar": 1977, "staat": "onbekend", "doos_papieren": "geen", "vraagprijs": "onbekend", "munt": "GBP", "verkoper": "handelaar", "servicegeschiedenis": "Volgens de advertentie geserviced, zonder vermelding van datum of uitvoerder en zonder servicedocumenten.", "staat_bron": "Good", "staat_bron_deel": "Good: \"This watch shows signs of wear and may have some minor scratches or marks on the case, bezel, or bracelet.\""}
+```
+
+### T30 run 2 (v5, Sonnet 5.5)
+
+```json
+{"merk": "Omega", "model": "Seamaster", "referentienummer": "onbekend", "bouwjaar": 1966, "staat": "gedragen", "doos_papieren": "enkel doos", "vraagprijs": 855.57, "munt": "GBP", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Good", "staat_bron_deel": "Good: \"This watch shows signs of wear and may have some minor scratches or marks on the case, bezel, or bracelet.\""}
 ```
