@@ -18,7 +18,7 @@ Reviews, fora en persartikels werden in geen enkele run gelezen.
 - **Wie had er moeten staan?** DB Hardwoods. Het stond in geen enkele run.
 - **Run 2 en Google: dezelfde bedrijven?** Alleen Hanssens Hout, BCFV en Martens Hout kwamen in allebei voor.
 
-**Waarom staat het ene bedrijf wel, en het andere niet?** Hanssens Hout heeft een winkelsite met prijzen en veel reviews. DB Hardwoods heeft een verouderde site zonder prijzen.
+**Waarom staat het ene bedrijf wel, en het andere niet?** Hanssens Hout heeft een winkelsite met prijzen en veel reviews, terwijl DB Hardwoods een verouderde site zonder prijzen heeft.
 
 ## GEO-audit: DB Hardwoods
 
