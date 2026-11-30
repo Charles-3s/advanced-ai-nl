@@ -8,17 +8,17 @@ DB Hardwoods is het bedrijf van mijn vader en ik help er mee. Daarom ken ik de m
 
 | Run | Zoekopdrachten van de AI | Pagina's die de AI las | Genoemde bedrijven |
 |---|---|---|---|
-| Eigen AI 1 | <nog in te vullen> | Vooral bedrijfssites met productpagina's en prijzen. Bobex (vergelijkingssite). | Hanssens Hout, BCFV, Gamma, Brico, NewStairs, Bobex |
-| Eigen AI 2 | <nog in te vullen> | Vooral bedrijfssites. Bobex (vergelijkingssite). | Hanssens Hout, BCFV, Martens Hout, NewStairs, Bobex |
-| Google AI-modus | <nog in te vullen> | 13 bronnen, meeste bedrijfssites, waaronder de rubberwood-pagina van DB Hardwoods. | Martens Hout, Ecohout, BCFV, Cras Woodshops, Hanssens Hout, Eurabo, Borra Trappen, Qualitrap, Trappen Verschaeve, TrapDirect |
+| Eigen AI 1 | Niet genoteerd. Het was een incognitochat en die was al gesloten. | Vooral bedrijfssites met productpagina's en prijzen. Bobex (vergelijkingssite). | Hanssens Hout, BCFV, Gamma, Brico, NewStairs, Bobex |
+| Eigen AI 2 | Niet genoteerd, om dezelfde reden. | Vooral bedrijfssites. Bobex (vergelijkingssite). | Hanssens Hout, BCFV, Martens Hout, NewStairs, Bobex |
+| Google AI-modus | Niet zichtbaar. Google toont ze niet. | 13 bronnen, meeste bedrijfssites, waaronder de rubberwood-pagina van DB Hardwoods. | Martens Hout, Ecohout, BCFV, Cras Woodshops, Hanssens Hout, Eurabo, Borra Trappen, Qualitrap, Trappen Verschaeve, TrapDirect |
 
 Reviews, fora en persartikels werden in geen enkele run gelezen.
 
-- **Zou een kenner van die markt dezelfde noemen?** <jouw antwoord>
+- **Zou een kenner van die markt dezelfde noemen?** Deels. Hanssens Hout, BCFV en Martens Hout verkopen echt rubberwood, maar vooral aan kleinere klanten en doe-het-zelvers. Een kenner zou ook DB Hardwoods noemen, want dat is een grote leverancier van rubberwood panelen. Dat weet ik omdat het het bedrijf van mijn vader is en ik er meehelp.
 - **Wie had er moeten staan?** DB Hardwoods. Het stond in geen enkele run.
 - **Run 2 en Google: dezelfde bedrijven?** Alleen Hanssens Hout, BCFV en Martens Hout kwamen in allebei voor.
 
-**Waarom staat het ene bedrijf wel, en het andere niet?** <één zin, zelf geschreven>
+**Waarom staat het ene bedrijf wel, en het andere niet?** Hanssens Hout heeft een winkelsite met prijzen en veel reviews. DB Hardwoods heeft een verouderde site zonder prijzen.
 
 ## GEO-audit: DB Hardwoods
 
