@@ -5,6 +5,7 @@ Het juiste antwoord staat er vóór de eerste run. Namen van verkopers zijn wegg
 Beoordelingsregels:
 - Bij `servicegeschiedenis` telt dezelfde inhoud in andere woorden als juist, ook met een extra detail uit de advertentie (zoals een meegeleverde factuur).
 - Bij `model` telt een extra detail uit de advertentie (zoals de diameter) als juist, zolang het model zelf klopt.
+- Bij `model` telt ook een kortere vorm van hetzelfde model als juist, zolang het hetzelfde horloge aanduidt (bv. "Constellation" voor "Constellation Automatic Chronometer").
 - Hoofdletters tellen niet mee (bv. "OMEGA" = "Omega").
 
 | ID | Input | Juiste antwoord | Waarom | Run 1 | Run 2 |
