@@ -11,6 +11,10 @@ Wat ik typ in een berichtje, en wat ik ermee bedoel.
 | `db press` | dumbbell press |
 | `bench` | bench press |
 | `spidercurl` | spider curl |
+| `spiders` | spider curls |
+| `hammer` | hammer curls |
+| `shoulders` | shoulder press |
+| `leg pres` | leg press |
 | `pull ups` | pull-ups |
 | `km` | lopen (lopen is de enige cardio die ik track) |
 | `cardio` | cardio, niet per se lopen |
@@ -19,7 +23,7 @@ Wat ik typ in een berichtje, en wat ik ermee bedoel.
 
 ## Mijn oefeningen per dag
 
-### Chestday: borst + triceps
+### Push: borst + triceps + schouders
 | Oefening | Spiergroep |
 |---|---|
 | Incline dumbbell press | borst |
@@ -28,8 +32,10 @@ Wat ik typ in een berichtje, en wat ik ermee bedoel.
 | Skullcrusher | triceps |
 | Pushdowns | triceps |
 | Dips | triceps |
+| Shoulder press | schouders |
+| Lateral raises | schouders |
 
-### Rug + biceps
+### Pull: rug + biceps
 | Oefening | Spiergroep |
 |---|---|
 | Pull-ups | rug |
@@ -39,19 +45,14 @@ Wat ik typ in een berichtje, en wat ik ermee bedoel.
 | Spider curls | biceps |
 | Hammer curls | biceps |
 | Curls | biceps |
-
-### Schouders (soms)
-| Oefening | Spiergroep |
-|---|---|
-| Lateral raises | schouders |
-| Shoulder press | schouders |
 | Reverse flies | schouders |
 
-### Benen (zelden)
+### Legs (zelden)
 | Oefening | Spiergroep |
 |---|---|
 | Squats | benen |
 | Deadlift | benen / rug |
+| Leg press | benen |
 
 ### Cardio
 | Oefening | Hoe ik het schrijf |
