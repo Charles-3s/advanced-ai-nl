@@ -1,6 +1,6 @@
 # Week 7: Skills en connectors
 
-## Mijn app
+## Mijn connector
 
 Ik koppelde Google Calendar aan ChatGPT. Eerst keek ChatGPT enkel in mijn primaire agenda en zei het foutief dat ik geen afspraken had. Toen ik dat aangaf, controleerde het ook mijn gedeelde agenda's en vond het wel mijn afspraken voor die week. Dit toont dat de connector nuttig is om mijn planning snel samen te vatten, maar dat ik altijd moet controleren welke agenda's de AI werkelijk raadpleegt.
 
