@@ -25,4 +25,7 @@ Het resultaat komt onder "Resultaten" in dit bestand.
 
 | ID | Verwacht antwoord | Antwoord van het lokale model | Tijd (s) | goed? |
 |---|---|---|---|---|
-| T01 | GO | OORDEEL: NO-GO RISICO'S: - A: "OEM" — Het product doet zich voor als een merkproduct. - D: "Logo/grafisch ontwerp" — document (deel 1, niet-pro \| deel 2, Pro): "Namaakartikelen." — Dit is een risico omdat het product een aangepast logo kan bevatten. UITLEG: Het product wordt aangeboden met een OEM-merknaam en het impliceert een namaakrisico. | 284.9 | |
+| T01 | GO | OORDEEL: NO-GO RISICO'S: - A: "OEM" — Het product doet zich voor als een merkproduct. UITLEG: Het merknaam "OEM" kan duiden op een product dat is vervaardigd door een andere partij. - C: "enkele brutogewicht 0.3 kg" — Hoewel het gewicht bekend is, is er geen informatie over de breukbaarheid van de tas. UITLEG: Er is geen informatie over de breekbaarheid van de tas. | 162 | |
+| T02 | GO | OORDEEL: NO-GO RISICO'S: - A: "Airpods Pro hoesje" — Het product doet zich voor als een merkproduct. - D: "OEM/ODM-fabrikant" — document (deel 1, niet-pro \| deel 2, Pro): "Namaakartikelen." — Dit geeft aan dat het product door een OEM/ODM-fabrikant is gemaakt, wat een risico op namaak of replica inhoudt. UITLEG: Het product doet zich voor als een product voor een specifiek merk, en de fabrikant is een OEM/ODM-fabrikant. | 140.1 | |
+
+T03 tot T10: niet gedraaid, Ollama crashte bij T03 op mijn laptop (16 GB). Ik heb het 2 keer geprobeerd.
