@@ -18,4 +18,4 @@ Alle drie in 1 gesprek: Gmail alleen heeft al de 3 benen. Ook WebSearch + Bash s
 
 ## Het been dat ik wegknip
 
-Ik zet send_message, reply en forward uit in de connector. Dan kan hij alleen nog concepten maken. Wat ik verlies: ongeveer 10 seconden per mail.
+Ik zet send_message, reply en forward op Always ask in de Gmail-connector. Been 3 is dus niet weg: Claude kan nog mailen, maar moet het mij altijd eerst vragen. Ik ben de rem. Echt wegknippen kan met Never allow. Wat ik verlies: ongeveer 10 seconden per mail.
