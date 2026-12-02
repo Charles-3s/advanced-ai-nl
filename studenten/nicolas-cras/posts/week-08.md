@@ -1,4 +1,4 @@
-# Week 8: <titel in je eigen woorden>
+# Week 8: Lokaal model + reflectie op mijn eigen model
 
 ## De trifecta van mijn AI
 
