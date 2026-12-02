@@ -32,7 +32,8 @@ if ($Id -ne "") { $items = $items | Where-Object { $_.id -eq $Id } }
 
 $rows = @()
 foreach ($it in $items) {
-    $req = @{ model = $model; prompt = $it.prompt; stream = $false }
+    # num_ctx: de v4-prompt met het Vinted-document is ~73.000 tekens. Standaard past dat niet.
+    $req = @{ model = $model; prompt = $it.prompt; stream = $false; options = @{ num_ctx = 32768 } }
     if ($canThink) { $req["think"] = $false }
     $body = $req | ConvertTo-Json -Depth 4
 

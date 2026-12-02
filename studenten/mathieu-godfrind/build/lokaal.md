@@ -25,4 +25,4 @@ Het resultaat komt onder "Resultaten" in dit bestand.
 
 | ID | Verwacht antwoord | Antwoord van het lokale model | Tijd (s) | goed? |
 |---|---|---|---|---|
-| T01 | GO | ``` / OORDEEL: GO / RISICO'S: geen / UITLEG: Er zijn geen aanwijzingen voor een merk, wettelijke beperkingen, moeilijkheden met verzending of verboden producten. / ``` | 45.4 | |
+| T01 | GO | ``` / OORDEEL: NO-GO / RISICO'S: / - A: "OEM" — Het product doet zich voor als een merkproduct. / - D: "Logo/grafisch ontwerp" — document (deel 1, niet-pro \| deel 2, Pro): "Namaakartikelen." — Dit is een risico omdat het product een aangepast logo kan bevatten. / UITLEG: Het product wordt aangeboden met een OEM-merknaam en het impliceert een namaakrisico. / ``` | 284.9 | |
