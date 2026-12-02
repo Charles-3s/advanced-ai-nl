@@ -9,7 +9,7 @@
 | klantbericht (skill) | ✔ bericht van een vreemde koper | ✘ | ✘ ik verstuur zelf |
 | Build: leveranciersproduct screenen | ✔ productpagina van een vreemde verkoper | ✘ | ✘ |
 | WebSearch | ✔ webpagina's | ✘ | ✔ de zoekvraag gaat naar buiten |
-| Bash | ✘ | ✔ alle bestanden op mijn laptop | ✔ kan internet op |
+| Bash | ✔ kan webpagina's ophalen | ✔ alle bestanden op mijn laptop | ✔ kan internet op |
 | SendMessage, PushNotification, RemoteTrigger | ✘ | ✘ | ✔ |
 
 ## Tel samen
@@ -18,4 +18,4 @@ Alle drie in 1 gesprek: Gmail alleen heeft al de 3 benen. Ook WebSearch + Bash s
 
 ## Het been dat ik wegknip
 
-Ik knip been 3 bij Gmail weg: alleen create_draft, ik klik zelf op verzenden. Wat ik verlies: ongeveer 10 seconden per mail.
+Ik zet send_message, reply en forward uit in de connector. Dan kan hij alleen nog concepten maken. Wat ik verlies: ongeveer 10 seconden per mail.
