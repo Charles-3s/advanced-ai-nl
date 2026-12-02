@@ -46,7 +46,7 @@ Mijn gok vooraf: even goed als in de cloud. De taak is simpel, gewoon mijn regel
 | Hoe faalde het | T05 verkeerd label | NO-GO op 2 GO's, daarna crash |
 | Data | servers van de aanbieder | bleef op mijn laptop |
 
-Mijn gok klopte niet. Bij T01, een katoenen tote bag, zag het model "OEM" als merkrisico. Bij T02, een hoesje voor AirPods Pro, zag het namaak. Mijn regel A zegt net dat "voor AirPods Pro" bij een hoesje geen risico is. De citaten stonden wel op de pagina, dus 2 keer F1. Bij T03 crashte Ollama. 2 keer geprobeerd, 2 keer hetzelfde. Mijn prompt met het Vinted-document is ± 73.000 tekens, dat is te veel voor mijn laptop.
+Mijn gok klopte niet. Bij T01, een katoenen tote bag, zag het model "OEM" als merkrisico. Bij T02, een hoesje voor AirPods Pro, zag het namaak. Mijn regel A zegt net dat "voor AirPods Pro" bij een hoesje geen risico is. De citaten stonden wel op de pagina, dus 2 keer F1. Bij T03 crashte Ollama. 2 keer geprobeerd, 2 keer hetzelfde. Mijn prompt met het Vinted-document is ± 73.000 tekens. Dat paste niet in de standaard context, en met een grotere context liep mijn laptop vol.
 
 Nog iets. Zonder wifi vroeg ik of een knuffel CE nodig heeft. Het lokale model zei dat dat bij een gewone knuffel zeer onwaarschijnlijk is. Mijn regel B zegt net dat knuffels CE moeten hebben. Zelfzeker en fout dus. Naar het nieuws van vandaag vragen ging wel eerlijk: hij zei dat hij het niet weet.
 
