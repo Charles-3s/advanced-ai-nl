@@ -8,8 +8,8 @@ Ik verwacht dat het lokale model even goed scoort als in de cloud (9 op 10 op T0
 
 - Model: `gemma4:e2b-it-q4_K_M` (via Ollama)
 - Geheugen van deze laptop: 16 GB
-- Prompt: v3, de laatst gemeten versie (bol.com)
-- Laatste cloud-score uit build/log.md (v3, claude -p met Haiku 5.5, 15 oktober 2026): T01-T10: 9 op 10 per run. T05 was in beide runs fout.
+- Prompt: v4, de laatst gemeten versie (Vinted, met het Vinted-document in de prompt)
+- Laatste cloud-score uit build/test-vinted.md (v4, claude -p met Haiku 5.5, 25 november 2026, 1 run): T01-T10: 9 op 10. T05 fout (verkeerd label).
 
 ## Zo start je de run
 
@@ -20,3 +20,9 @@ Zet eerst Ollama aan. Open dan PowerShell in je eigen map (`studenten\mathieu-go
 ```
 
 Het resultaat komt onder "Resultaten" in dit bestand.
+
+## Resultaten (automatisch)
+
+| ID | Verwacht antwoord | Antwoord van het lokale model | Tijd (s) | goed? |
+|---|---|---|---|---|
+| T01 | GO | ``` / OORDEEL: GO / RISICO'S: geen / UITLEG: Er zijn geen aanwijzingen voor een merk, wettelijke beperkingen, moeilijkheden met verzending of verboden producten. / ``` | 45.4 | |
