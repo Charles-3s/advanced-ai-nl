@@ -49,7 +49,8 @@ foreach ($it in $items) {
     Write-Host "Model:    $($res.response.Trim())"
     Write-Host "Verwacht: $($it.verwacht)"
 
-    $antwoord = (($res.response.Trim()) -replace "`r?`n", " / ") -replace "\|", "\|"
+    # ``` en enters worden een spatie, zodat de tabel niet breekt. De inhoud blijft gelijk.
+    $antwoord = (($res.response -replace '```', ' ') -replace '\s*\r?\n\s*', ' ' -replace '\s{2,}', ' ').Trim() -replace '\|', '\|'
     $rows += "| $($it.id) | $($it.verwacht) | $antwoord | $sec | |"
 }
 
