@@ -31,3 +31,19 @@ Voorstel, nog na te lezen door mij.
 | T02 | GO | OORDEEL: NO-GO RISICO'S: - A: "Airpods Pro hoesje" — Het product doet zich voor als een merkproduct. - D: "OEM/ODM-fabrikant" — document (deel 1, niet-pro \| deel 2, Pro): "Namaakartikelen." — Dit geeft aan dat het product door een OEM/ODM-fabrikant is gemaakt, wat een risico op namaak of replica inhoudt. UITLEG: Het product doet zich voor als een product voor een specifiek merk, en de fabrikant is een OEM/ODM-fabrikant. | 140.1 | fout, F1. "Airpods Pro hoesje" staat op de pagina (regel 175). "OEM/ODM" staat op de pagina (regel 225, als "OEM/ODM-fabrikant"). Het D-citaat "Namaakartikelen." staat in het document (build/bronnen/vinted-catalogusregels.md, regel 39). |
 
 T03 tot T10: niet gedraaid, Ollama crashte bij T03 op mijn laptop (16 GB). Ik heb het 2 keer geprobeerd.
+
+## Vergelijking cloud tegen lokaal
+
+| | Cloud | Lokaal |
+|---|---|---|
+| Model | Haiku 5.5 via claude -p | gemma4:e2b-it-q4_K_M |
+| Geheugen van je laptop | n.v.t. | 16 GB |
+| Score op T01-T10 | 9 van 10 (prompt v4, 1 run, T05 fout) | 0 van 2 (T01 en T02 fout; T03-T10 niet gedraaid: crash) |
+| Kost per run | € 0,0011 (gemeten met prompt v3, input T01, build/kosten.md). Prompt v4 is langer, dus duurder. Niet apart gemeten. | € 0 |
+| Tijd per input | 30 s gemeten bij het draaien (build/kosten.md, T01, v3) | 140,1 s (T02), 162 s (T01) |
+| Hoe faalde het? | T05: verkeerd label (NO-GO (B) in plaats van ONZEKER) | Risico's gevonden op T01 en T02, terwijl het GO is. Regel A niet gevolgd bij "voor Airpods Pro". Daarna crash bij T03 door te weinig geheugen. |
+| Waar ging de data naartoe? | De servers van de aanbieder | Bleef op de laptop |
+
+## Verschil met mijn verwachting
+
+Verklaring: nog in te vullen door jou.
