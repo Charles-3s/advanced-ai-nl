@@ -21,3 +21,6 @@
 - T03: model zegt onzeker, mijn verwachte antwoord is neutraal. Twijfelgeval, verwacht antwoord aanpassen vóór een volgende run, niet nu.
 - Set v2 (T01–T30), prompt v3, Haiku 5.5, `claude -p --tools ""`, elke input in een aparte sessie: 23 op 30 (set v2, 1 run). T01–T10: 10 op 10 (set v2, 1 run). T11–T30: 13 op 20 (set v2, 1 run). Verwachte antwoorden voor de run vastgelegd en niet aangepast, prompt niet aangepast.
 - Fouten bij T11–T30 (model zei, ik verwachtte): T11 neutraal, positief. T15 onzeker, neutraal. T16 onzeker, positief. T26 onzeker, neutraal. T27 niet over defensie, positief. T28 onzeker, positief. T29 onzeker, neutraal.
+
+## Week 7
+- Week 7, skill /defensielabel, 3 tests in sub-agents (Sonnet 5.5): formaat 3 van 3 juist, labels 3 van 5, 1 van 3 tests volledig juist. T12: skill onzeker, ik positief, zelfde patroon als week 5 (onzeker zonder bedrag of bestelling). T27: skill niet over defensie, ik positief, twijfelgeval, verwacht antwoord aanpassen voor een volgende run, niet nu. Skill niet bijgestuurd, want T12, T21 en T27 zijn controle-inputs.
