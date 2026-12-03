@@ -6,7 +6,7 @@ De tool analyseert nu ook herstel en zegt "onzeker" bij weinig info.
 
 ## Wat kan hij niet?
 
-Lokaal zegt hij bijna nooit "onzeker" en schat hij verkeerd in.
+Lokaal zei hij bij T04, T08 en T10, waar ik "onzeker" verwachtte, 0 van 3 keer "onzeker", en schatte hij verkeerd in.
 
 ## Welk cijfer bewijst dat?
 
@@ -14,6 +14,6 @@ Lokaal zegt hij bijna nooit "onzeker" en schat hij verkeerd in.
 
 Op nieuwe inputs (T31–T40) haalde de cloud maar 6, 6 en 5 op 10 (Opus 5.5, prompt v7, 3 runs).
 
-Ik raad de cloud aan. De Build in de cloud moet nog verbeteren, zodat hij ook bij vage inputs minstens 9 op 10 haalt. Als dat te lastig is, proberen we een koppeling met Strava, om via hartslag, tempo en dergelijke duidelijkere informatie te krijgen. Het nadeel is dat de sporter dan ook nog moet betalen voor Strava Plus.
+Ik raad de cloud aan. De Build in de cloud moet nog verbeteren, zodat hij ook bij vage inputs minstens 9 op 10 haalt. Na pitch 1 ben ik te weten gekomen dat Strava-data niet in een AI-toepassing mag (Strava API Policy, sectie 5.3), dus een koppeling met Strava gaat niet.
 
 Voor de privégegevens: sporters geven vooraf toestemming en zetten geen namen of locaties in hun notities.
