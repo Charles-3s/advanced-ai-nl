@@ -5,7 +5,7 @@ Twee video's van drie minuten. 5% elk, samen 10% van je eindcijfer. Je levert ze
 | | Wat | Tegen |
 |---|---|---|
 | **Pitch 1** | Je richting | dinsdag 1 december, 23:59 |
-| **Pitch 2** | Je Build, in beeld: de opening van je verdediging | dinsdag 15 december, 23:59 |
+| **Pitch 2** | Je Build, in beeld: de opening van je verdediging | dinsdag 15 december, 15:00 |
 
 ## Waarom
 
@@ -48,7 +48,7 @@ Zeg en toon in drie minuten:
 
 Je AI kan elk van deze voor je maken. Het blijft een **video** van drie minuten: een website alleen is geen pitch, een schermopname ervan wel.
 
-Pitch 2 is de opening van je verdediging. Op 16 december stel ik je in de les vragen over je memo en je twee pitches. Ik heb je video dan al bekeken.
+Pitch 2 is de opening van je verdediging. Op 16 december tonen we je video in de les, aan de hele klas. Daarna stel ik je vragen over je memo en je twee pitches, en een geloot klasgenoot stelt er één. Iedereen is er, van 10:30 tot 13:30.
 
 ## Hoe we punten geven: pitch 1
 
