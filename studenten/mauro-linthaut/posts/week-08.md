@@ -51,6 +51,26 @@ Bij de eerste inputs stond mijn wifi nog aan, omdat ik in Claude wilde vragen of
 
 Juist per veld (lokaal, op 10): risico 5, bewaartermijn 10, lopende kosten 0, instapkosten 10, uitstapkosten 10, index 4, uitkering 10, ongunstig scenario 0.
 
+Per input, naast mijn vorige runs (goed = 8 van 8 velden juist):
+
+| Input | v1, week 2 | v1 + voorbeelden en regels, 9 okt (Sonnet 5.5) | v1.2, 21 okt (Sonnet 5.5) | Lokaal, 2 dec (llama3.2) |
+|---|---|---|---|---|
+| T01 | goed | goed | goed | fout |
+| T02 | fout | goed | goed | fout |
+| T03 | fout | goed | goed | fout |
+| T04 | fout | fout | goed | fout |
+| T05 | goed | goed | goed | fout |
+| T06 | niet gedraaid | goed | goed | fout |
+| T07 | niet gedraaid | goed | goed | fout |
+| T08 | niet gedraaid | goed | goed | fout |
+| T09 | niet gedraaid | goed | goed | fout |
+| T10 | niet gedraaid | goed | goed | fout |
+| **Score** | 2 van 5 | 9 van 10 | 10 van 10 | 0 van 10 |
+
+In week 2 draaide ik elke input twee keer, de andere kolommen zijn één run. In een aparte test op 21 oktober haalde v1.2 in drie runs 10, 10 en 9 van 10.
+
+Het lokale model deed het op alle 10 inputs anders: bij het ongunstige scenario gaf het telkens cijfers uit de voorbeelden in mijn prompt, en bij 8 van de 10 ook de lopende kosten van 0,58%. Voor mij als belegger betekent dat: het lokale model is niet betrouwbaar.
+
 Vooraf schreef ik dat ik 7 van 10 verwachtte. Daarmee bedoelde ik ongeveer 70% van de testset juist, niet 7 volledig juiste KID's. Gemeten waren het 49 van 80 velden (61%) en 0 van 10 volledig juiste KID's.
 
 Ik verwachtte ook dat het vooral zou falen bij het ongunstige scenario, door de verkeerde kolom. Dat het vooral daar faalde, klopte volgens mij: 0 van 10 juist. Maar ook de lopende kosten waren 0 van 10. Of het door de verkeerde kolom kwam, weet ik niet. Bij T05 (VanEck Semiconductor) gaf het model 8.300 USD en -3,66%, hetzelfde scenario als in het voorbeeld VanEck Defense in mijn prompt.
